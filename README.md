@@ -1,13 +1,15 @@
 # Estudando-Wazuh---SOC
 
-Esse laboratório tem como objetivo estudar como o Wazuh funciona e como identificar e entender os alertas gerados por ele. Minha intenção é evoluir esse cenário futuramente, implementando um SOAR e também um DFIR para tratamento de incidentes.
+## Objetivo
 
-Olá,
+Esse laboratório simples tem como objetivo estudar como o Wazuh funciona e como identificar e entender os alertas gerados por ele. Minha intenção é evoluir esse cenário futuramente, implementando um SOAR e também um DFIR para tratamento de incidentes.
 
-Nesse lab simples, o intuito era começar a brincar com o Wazuh. O Wazuh é um SIEM e um HIDS open-source que possibilita através de um agente instalado no dispositivo, gerar alertas para o SOC analisar, além de oferecer Threat Intell via Mitre Attack, entre outros.
+O Wazuh é um SIEM e um HIDS open-source que possibilita através de um agente instalado no dispositivo, gerar alertas para o SOC analisar, além de oferecer Threat Intell via Mitre Attack, entre outros.
 
 Para instalação, basta consultar a documentação oficial(A versão utilizada nesse laboratório foi a all-in-one):
 https://documentation.wazuh.com/current/quickstart.html
+
+## Simulação
 
 A simulação foi realizada via VM Ware, em uma vm ubuntu server. Através da imagem abaixo, é possível visualizar como o lab foi montado:
 
@@ -19,6 +21,8 @@ foram utilizados para montagem:
 1x vm para simular um endpoint, que no caso foi um Windows 11
 
 Para realizar os testes, coloquei as 3 máquinas virtuais em um segmento de rede separado e para facilitar meu acesso web, adiconei uma interface em Bridge para o Firewall e Wazuh.
+
+## Testes Realizados
 
 O print abaixo mostra o usuário "hacker" sendo criado via cmd e em seguida sendo adicionado ao grupo de Administradores locais:
 
