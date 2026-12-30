@@ -4,7 +4,11 @@
 
 Esse laboratório simples tem como objetivo estudar como o Wazuh funciona e como identificar e entender os alertas gerados por ele. Minha intenção é evoluir esse cenário futuramente, implementando um SOAR e também um DFIR para tratamento de incidentes.
 
-O Wazuh é um SIEM e um HIDS open-source que possibilita através de um agente instalado no dispositivo, gerar alertas para o SOC analisar, além de oferecer Threat Intell via MITRE ATT&CK, entre outros.
+O Wazuh é um SIEM (Security Information Event Management) open-source que oferece recursos que vão além de um SIEM comum, atuando como um HIDS (Host-based Intrusion Detection System). Com isso, além da correlação de eventos, ele monitora cada dispositivo através de um agente instalado no equipmanto. O Wazuh possui 3 motores principais:
+
+1 - w.indexer -> É o motor analítico para pesquisa. Indexa e armazena os alertas gerados
+2 - w.server -> Analisa os dados recebidos dos agentes e os processa usando Threat Intell.
+3 - w.dashboard -> Esse é o menu para visualização de relatórios, como compliance, integridade de arquivos críticos, etc.
 
 Para instalação, basta consultar a documentação oficial (A versão utilizada nesse laboratório foi a all-in-one):
 https://documentation.wazuh.com/current/quickstart.html
